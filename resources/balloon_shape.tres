@@ -1,0 +1,4 @@
+[gd_resource type="CircleShape2D" load_steps=1 format=3 uid="uid://circle_shape_001"]
+
+resource_name = "balloon_shape"
+radius = 25.0

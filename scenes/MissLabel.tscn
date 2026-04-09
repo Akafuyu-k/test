@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://misslabel001"]
+
+[ext_resource type="Script" path="res://scripts/MissLabel.gd" id="1_miss"]
+
+[node name="MissLabel" type="Label"]
+offset_left = -40.0
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+text = "Miss"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_miss")
