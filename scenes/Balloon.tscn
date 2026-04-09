@@ -1,7 +1,6 @@
-[gd_scene load_steps=3 format=3 uid="uid://balloon001"]
+[gd_scene load_steps=2 format=3 uid="uid://balloon001"]
 
 [ext_resource type="Script" path="res://scripts/Balloon.gd" id="1_balloon"]
-[ext_resource type="Shape2D" uid="uid://circle_shape_001" path="res://resources/balloon_shape.tres" id="2_shape"]
 
 [node name="Balloon" type="Area2D"]
 collision_layer = 1
@@ -16,4 +15,6 @@ offset_bottom = 25.0
 color = Color(1, 0.5, 0.5, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-shape = ExtResource("2_shape")
+
+[node name="CircleShape2D" type="CircleShape2D" parent="CollisionShape2D"]
+radius = 25.0

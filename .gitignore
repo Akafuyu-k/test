@@ -1,0 +1,15 @@
+# Godot 4+ 忽略文件
+
+# Godot 编辑器生成的文件夹
+.godot/
+
+# Godot 4 UID 文件（可选，建议忽略）
+*.uid
+
+# 导入生成的文件
+*.import
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
