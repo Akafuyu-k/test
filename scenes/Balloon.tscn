@@ -4,7 +4,8 @@
 
 [node name="Balloon" type="Area2D"]
 collision_layer = 1
-collision_mask = 0
+collision_mask = 1
+input_pickable = true
 script = ExtResource("1_balloon")
 
 [node name="ColorRect" type="ColorRect" parent="."]

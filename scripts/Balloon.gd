@@ -19,6 +19,9 @@ signal balloon_clicked(position: Vector2)
 signal balloon_missed(position: Vector2)
 
 func _ready():
+	# 启用输入拾取
+	input_pickable = true
+	
 	# 初始化缩放
 	current_scale = min_scale
 	scale = Vector2(current_scale, current_scale)
